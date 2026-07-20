@@ -1,0 +1,28 @@
+# Unity
+Library/
+Temp/
+Logs/
+*.csproj
+*.sln
+UserSettings/
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large files
+*.mp4
+*.wav
+*.flac
+*.pth

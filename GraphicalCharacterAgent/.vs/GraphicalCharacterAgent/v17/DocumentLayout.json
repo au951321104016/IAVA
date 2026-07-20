@@ -1,0 +1,155 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|c:\\dissertation\\unity\\graphicalcharacteragent\\assets\\scripts\\tts\\ttsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tts\\ttsmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\character\\animationprioritymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\animationprioritymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|c:\\dissertation\\unity\\graphicalcharacteragent\\assets\\scripts\\core\\agenthttpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\core\\agenthttpserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\tts\\espeakprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\tts\\espeakprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\character\\lipsynccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\lipsynccontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\character\\idlebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\idlebehaviour.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\debug\\manualblendshapeui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\debug\\manualblendshapeui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|C:\\Dissertation\\unity\\GraphicalCharacterAgent\\assets\\scripts\\character\\blendshapecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{51035BE0-593A-2892-F736-585214791A70}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\character\\blendshapecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AgentHTTPServer.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Core\\AgentHTTPServer.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Core\\AgentHTTPServer.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Core\\AgentHTTPServer.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Core\\AgentHTTPServer.cs",
+              "ViewState": "AgIAAKYAAAAAAAAAAADwv7MAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-09T11:02:42.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ESpeakProvider.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\TTS\\ESpeakProvider.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TTS\\ESpeakProvider.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\TTS\\ESpeakProvider.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TTS\\ESpeakProvider.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwDMAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T23:15:21.514Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LipSyncController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\LipSyncController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\LipSyncController.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\LipSyncController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\LipSyncController.cs",
+              "ViewState": "AgIAAHoAAAAAAAAAAAAAAIgAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-07T16:21:12.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TTSManager.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\TTS\\TTSManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\TTS\\TTSManager.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\TTS\\TTSManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\TTS\\TTSManager.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAswF0AAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-01T13:33:39.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BlendshapeController.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\BlendshapeController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\BlendshapeController.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\BlendshapeController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\BlendshapeController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAYwEgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T23:11:18.595Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AnimationPriorityManager.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\AnimationPriorityManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\AnimationPriorityManager.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\AnimationPriorityManager.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\AnimationPriorityManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T22:47:32.483Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IdleBehaviour.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\IdleBehaviour.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Character\\IdleBehaviour.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Character\\IdleBehaviour.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Character\\IdleBehaviour.cs",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAowFYAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-29T22:44:09.42Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ManualBlendshapeUI.cs",
+              "DocumentMoniker": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Debug\\ManualBlendshapeUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\Debug\\ManualBlendshapeUI.cs",
+              "ToolTip": "C:\\Dissertation\\unity\\GraphicalCharacterAgent\\Assets\\Scripts\\Debug\\ManualBlendshapeUI.cs",
+              "RelativeToolTip": "Assets\\Scripts\\Debug\\ManualBlendshapeUI.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAgwGEAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-23T21:23:22.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
