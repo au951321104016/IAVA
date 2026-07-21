@@ -84,11 +84,9 @@ namespace IAVA.TTS
                 }
                 else
                 {
-                    // eSpeak-NG fallback
-                    string tempWav = Path.Combine(Application.temporaryCachePath, "espeak_out.wav");
-                    await RunESpeakAsync($"\"{text}\" -w \"{tempWav}\" -v en+f3");
-                    ReadWav(tempWav, out samples, out sampleRate, out channels, out duration);
-                    UnityEngine.Debug.Log($"[ESpeakProvider] eSpeak fallback audio: {duration:F2}s");
+                    // Kokoro unavailable — skip speech (don't use eSpeak audio fallback)
+                    UnityEngine.Debug.LogWarning("[ESpeakProvider] Kokoro unavailable, skipping speech.");
+                    return null;
                 }
 
                 // Step 4: Estimate phoneme timing
